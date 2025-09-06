@@ -1,0 +1,1 @@
+# details-proj.java
